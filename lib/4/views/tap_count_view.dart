@@ -19,7 +19,7 @@ class _TapCountViewState extends State<TapCountView> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Tap Counter')),
+      appBar: AppBar(title: const Text('Tap Counter - 6451071005')),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

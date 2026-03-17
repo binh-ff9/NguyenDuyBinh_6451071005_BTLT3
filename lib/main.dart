@@ -6,9 +6,8 @@ import 'package:project/5/apps/pointer_position_app.dart';
 import '1/apps/tap_demo_app.dart';
 
 void main() {
-  runApp(const PointerPositionApp());
+  runApp(const TapDemoApp());
 }
-
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});

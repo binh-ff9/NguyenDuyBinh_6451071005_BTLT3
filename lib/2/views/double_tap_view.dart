@@ -19,17 +19,11 @@ class _DoubleTapViewState extends State<DoubleTapView> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Double Tap Demo'),
-      ),
+      appBar: AppBar(title: const Text('Double Tap Demo - 6451071005')),
       body: Center(
         child: GestureDetector(
           onDoubleTap: _toggleColor,
-          child: Container(
-            width: 200,
-            height: 200,
-            color: _boxColor,
-          ),
+          child: Container(width: 200, height: 200, color: _boxColor),
         ),
       ),
     );
